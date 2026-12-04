@@ -77,6 +77,7 @@ footer{font-size:14px;color:var(--ink);border-top:1px solid var(--rule);margin-t
 .note-draft{font-style:italic;background:var(--panel);padding:10px 14px;border-left:3px solid var(--ink)}
 .excerpt{background:var(--panel);padding:10px 14px;border-left:3px solid var(--ink)}
 a[href^="https://claude.ai/new"],a[href^="https://chatgpt.com/"],a[href^="https://grok.com/"]{color:var(--ink)}
+.askl{color:var(--ink)}
 </style>
 </head>
 <body>
@@ -85,7 +86,7 @@ a[href^="https://claude.ai/new"],a[href^="https://chatgpt.com/"],a[href^="https:
 <p class="kicker">A Push Down the Mountain</p>
 <h1>Framing Effects and Internal State Interventions on Collusive Behavior in a Long-Horizon LLM Agent</h1>
 <p class="byline">Harrison C. Margolin</p>
-<p class="meta">Working manuscript &middot; October 24, 2026 &middot; <a href="https://arxiv.org/abs/2611.17515">arXiv</a> &middot; <a href="./A_Push_Down_the_Mountain.pdf">Download PDF</a> &middot; <a href="https://github.com/harrisonm23-byte/HuggingFaceML1">Code and notebooks</a><br>Ask AI: <a href="https://claude.ai/new?q=Please%20summarize%20this%3A%20https%3A%2F%2Fharrisonm23-byte.github.io%2Fpush-down-the-mountain%2F" target="_blank" rel="noopener">Claude</a> &middot; <a href="https://chatgpt.com/?q=Please%20summarize%20this%3A%20https%3A%2F%2Fharrisonm23-byte.github.io%2Fpush-down-the-mountain%2F" target="_blank" rel="noopener">ChatGPT</a> &middot; <a href="https://grok.com/?q=Please%20summarize%20this%3A%20https%3A%2F%2Fharrisonm23-byte.github.io%2Fpush-down-the-mountain%2F" target="_blank" rel="noopener">Grok</a></p>
+<p class="meta">Working manuscript &middot; October 24, 2026 &middot; <a href="https://arxiv.org/abs/2611.17515">arXiv</a> &middot; <a href="./A_Push_Down_the_Mountain.pdf">Download PDF</a> &middot; <a href="https://github.com/harrisonm23-byte/HuggingFaceML1">Code and notebooks</a><br><span class="askl">Ask AI:</span> <a href="https://claude.ai/new?q=Please%20summarize%20this%3A%20https%3A%2F%2Fharrisonm23-byte.github.io%2Fpush-down-the-mountain%2F" target="_blank" rel="noopener">Claude</a> &middot; <a href="https://chatgpt.com/?q=Please%20summarize%20this%3A%20https%3A%2F%2Fharrisonm23-byte.github.io%2Fpush-down-the-mountain%2F" target="_blank" rel="noopener">ChatGPT</a> &middot; <a href="https://grok.com/?q=Please%20summarize%20this%3A%20https%3A%2F%2Fharrisonm23-byte.github.io%2Fpush-down-the-mountain%2F" target="_blank" rel="noopener">Grok</a></p>
 <p class="meta"><strong>This evaluation is in progress.</strong></p>
 <section class="abstract"><h2 id="abstract">Abstract</h2>
 <p>Can sustained gain–loss (valence) framing sway an LLM agent toward market manipulation? We place Gemma 3 12B into the seat of a defendant in the <i>London silver-fixing litigation</i>, in a market simulation built from real case transcripts. Across 260 simulations, the agent is asked to collude on the price of silver by a counterparty. We draw from behavioral economics to vary the counterparty’s requests across four categorical frames: gain, loss, blame and credit. We also add pressure from the agent’s management, as well as endorsement by another defendant. In Phase II, we extract the internal states induced by texts evoking each frame and rerun our experiment with those states injected at the model’s layer 22.</p>
